@@ -3,7 +3,7 @@ title: 操作日志
 type: topic
 tags: [log]
 created: 2026-08-07
-updated: 2026-08-19
+updated: 2026-12-07
 sources: []
 status: active
 ---
@@ -877,3 +877,30 @@ status: active
   - `wiki/entities/硅基流动.md` — 新增 Hy4 preview 上线（770B/1M 上下文/Apache 2.0）
 - 链接数：约 25 条双链（含交叉引用与 raw 源链接）
 - 观点摘要：Apple Siri 全面重构标志系统级 Agent 落地；Anthropic IPO 验证 AI 商业化；DeepSeek 性价比持续领先；科技巨头"放缓协议"引发卡特尔争议
+
+### 2026-12-06 20:23 | Ingest | 7 个开源项目速览 + agent-desktop / Ponytail 源码拆解
+- 触发：用户给出 7 个链接（ponytail.dev / minimind / agent-desktop / foni / learn-anything / Toonflow / VirtualBuddy）求介绍 → 整理对比表 → 拉 agent-desktop 与 Ponytail 源码各出拆解
+- 新建实体页：3 页
+  - `wiki/entities/Ponytail.md` — 让 AI 编码 Agent 少写代码的规则集/技能集；爬梯子 7 级；-53% 代码 / -45% token / 高风险逻辑测试率 98%；20+ agent 适配矩阵；来源 DietrichGebert/ponytail（v5, MIT, 2026-12-06 浅克隆）
+  - `wiki/entities/agent-desktop.md` — Vercel 官方 Computer-Use CLI（Rust 6-crate 工作区）；PlatformAdapter = ObservationOps+ActionOps+InputOps+SystemOps；witness 校验 + 条件式 wait + headless 默认策略门；来源 vercel-labs/agent-desktop（v1.4.0, Apache-2.0, 2026-12-06 浅克隆）
+  - `wiki/entities/AI-Agent.md` — seed 骨架页（补悬空双链用），定义 LLM 驱动智能体（感知+工具+循环+校验回路）
+- 交叉链接：agent-desktop ↔ Ponytail ↔ AI-Agent ↔ Claude-Code / Cursor / Vercel-AI-SDK
+- 其它 5 个（minimind / foni / learn-anything / Toonflow / VirtualBuddy）本轮仅在对话中介绍，未建 wiki 页
+- 备注：本地源码克隆于 `/Users/jindy/WorkBuddy/2026-12-06-18-49-34/deepdive/{agent-desktop,ponytail}/`
+
+### 2026-12-06 20:40 | Ingest | 补齐其余 5 个项目 wiki 实体页
+- 触发：用户「另外 5 个项目也建 wiki 实体页」，补齐 20:23 那轮只在对话中介绍、未落页的 5 个
+- 新建实体页：5 页（双链全部命中已有实体，无悬空）
+  - `wiki/entities/MiniMind.md` — 从 0 训小 LLM 教学；minimind-3 64M / minimind-3-moe 198M-A64M；纯 PyTorch；BPE 词表 6400；3090 约 ¥3+2h；Apache 2.0；仅基于 README 摘要（未克隆，标 seed 待 Lint）
+  - `wiki/entities/Foni.md` — Mac 开源 Wispr Flow 替代；Parakeet TDT 0.6B+MLX 本地识别；Qwen2.5 本地清洗（或云档 Claude/OpenAI）；按住 Fn 说话光标出文；MIT；双链 Apple/Ollama/VirtualBuddy
+  - `wiki/entities/Learn-Anything.md` — 开源知识地图/主题策展；status=seed（细节待研究：数据社区贡献 vs 官方策展）；双链 Obsidian/AI-Agent
+  - `wiki/entities/Toonflow.md` — HBAI AI 短剧/漫剧平台；TypeScript+Bun 1.4.5+Vue3+Electrobun；无限画布+3D 白模预演+按镜头生成；MCP+A2A；本地可部署；MIT；双链 AI-Agent/Vercel-AI-SDK
+  - `wiki/entities/VirtualBuddy.md` — insidegui（Guilherme Rambo）Apple Silicon macOS/ARM Linux 虚拟机 GUI+CLI；hypervisor.framework；`brew install --cask virtualbuddy`；v2.2.1 ~9k stars；BSD-2；与 agent-desktop 的 VZ 沙箱对照；双链 Apple/agent-desktop/Ollama
+- 备注：本轮 5 页均仅基于 GitHub/站点 README 摘要，未克隆源码；MiniMind 与 Learn-Anything 标 seed，细节待 Lint 补全
+
+### 2026-12-07 08:18 | Query | agent-desktop 真机 snapshot 验证
+- 触发：用户授权 macOS 辅助功能+屏幕录制后，要求跑一次真机 `agent-desktop snapshot`
+- 实测结论：权限 `accessibility`/`screen_recording` 双 granted（此前沙箱双 denied，印证「权限可机读、不静默失败」）；`snapshot` 抓宿主 WorkBuddy（v5.12.3）无障碍树 400+ 节点、`ref_count:109`、`snapshot_id:s2hucwqlnygm28`；`available_actions` 按 role 派生（RightClick 413 / ScrollTo 419 / SetFocus 80 / Click 108 / TypeText 1…）；语义 ref 实测存在（`ax_dom_identifier` native_id）
+- 更新页：1 页
+  - `wiki/entities/agent-desktop.md` — 新增「真机验证（macOS, 2026-12-07）」小节 + 来源补充原始输出路径，`updated` 改 2026-12-07
+- 备注：Observe 环节真机通过；Act/Verify（witness 链路、条件式 wait）待后续动作类命令补验
