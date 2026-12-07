@@ -904,3 +904,14 @@ status: active
 - 更新页：1 页
   - `wiki/entities/agent-desktop.md` — 新增「真机验证（macOS, 2026-12-07）」小节 + 来源补充原始输出路径，`updated` 改 2026-12-07
 - 备注：Observe 环节真机通过；Act/Verify（witness 链路、条件式 wait）待后续动作类命令补验
+
+### 2026-12-07 08:39 | Ingest | 5 项目源码级深潜，升级 wiki 实体页
+- 触发：用户「继续 c」，对 5 个仅 README 摘要的项目做源码深潜
+- 浅克隆至 `/Users/jindy/WorkBuddy/2026-12-06-18-49-34/deepdive/`：minimind(23M) / foni(2.2M) / Toonflow-app(123M) / VirtualBuddy(88M) / learn-anything(占位)
+- 升级 4 页（补源码实读细节 + 关键代码定位）：
+  - `wiki/entities/MiniMind.md` — 实读 `model/model_minimind.py:91`（per-head RMSNorm+GQA+flash）、`MOEFeedForward`（straight-through top-1 权重 + 负载均衡 aux loss + 未命中专家补零梯度）、`train_pretrain.py`（bf16+fp16 ckpt+seed 42）、`lm_dataset.py`（add_system_ratio=0.2 数据增广）；成本表 3090 SFT ¥3.0/¥4.2
+  - `wiki/entities/Foni.md` — 纯 Python+PyObjC 全链路拆解：`hotkeys.py`（FN=0x800000 keycode63 + 动态命令键）、`audio.py`（AudioUnit float32 chunk）、`speech.py`（Parakeet-MLX 双引擎+split_at_pauses 边说边转+difflib 词纠正学习）、`ai_local.py`（mlx-lm prompt cache）、`system.py`（AX 读光标+CGEvent 注入+NSPasteboard 兜底）
+  - `wiki/entities/Toonflow.md` — Bun monorepo + **Electrobun（Bun 当 main process 而非 Electron）** + Vue3.5/Element Plus/Vue Flow 画布；`packages/mcp` stdio server、`packages/nodes/*` 生成节点；AGENTS.md 有「线上 OSS/DB 删除红线 + 小驼蛇命名规范」
+  - `wiki/entities/VirtualBuddy.md` — **修正旧版错误**：实为 Virtualization.framework（VZVirtualMachine，0 处 hypervisor C API 引用），非 hypervisor.framework；`VirtualCore/Source/Virtualization/*` + `vbctl` 结构化 JSON 输出（ControlClient/ControlOutput 枚举）
+- 1 页维持 seed：`wiki/entities/Learn-Anything.md` — 核查发现 GitHub org public_repos=0，主仓全部重定向到占位仓（readme.md+soon.ts，"open source in future 🖤"，关联 linsa.io，last push 2026-08-15），源码暂不可得无法深潜
+- 备注：4 仓源码实读完成；Learn-Anything 待其真正开源再升级
