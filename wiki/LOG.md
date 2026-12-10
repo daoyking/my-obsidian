@@ -915,3 +915,14 @@ status: active
   - `wiki/entities/VirtualBuddy.md` — **修正旧版错误**：实为 Virtualization.framework（VZVirtualMachine，0 处 hypervisor C API 引用），非 hypervisor.framework；`VirtualCore/Source/Virtualization/*` + `vbctl` 结构化 JSON 输出（ControlClient/ControlOutput 枚举）
 - 1 页维持 seed：`wiki/entities/Learn-Anything.md` — 核查发现 GitHub org public_repos=0，主仓全部重定向到占位仓（readme.md+soon.ts，"open source in future 🖤"，关联 linsa.io，last push 2026-08-15），源码暂不可得无法深潜
 - 备注：4 仓源码实读完成；Learn-Anything 待其真正开源再升级
+
+### 2026-12-10 09:28 | Ingest + File Back | 本地模型一键满速（Magnitude / mg-room / q36）补进 wiki
+- 触发：用户「把 q36 用法和 Magnitude 结论补进 Obsidian」
+- 新建 3 页（全含 frontmatter，双链均命中已有实体，无悬空）：
+  - `wiki/entities/Magnitude.md` — 本机 GGUF 推理运行时（CLI+服务 10100），命令对照表、三模型实测（Qwen3.6 主力 18~24 tok/s）、`~/.local/bin/mg-room` 一键满速、四工具接入点；status=active
+  - `wiki/qa/本地模型一键满速-Magnitude.md` — QA 回填：结论先行（Qwen3.6 主力 / Qwen4 仅空闲才值 load）、速度看 load 时刻 free 的认知、mg-room 全链路、四工具接入对照表；status=active
+  - `wiki/entities/Hermes.md` — provider 路由 CLI（config.yaml），seed 骨架（补 dangling 用）
+- 更新 1 页：`wiki/entities/Qwen.md` — 「项目使用」加本地实测结论指向 QA + 「相关实体」加 [[Magnitude]]/[[Ollama]] 入链
+- 关键事实固化：magnitude `models stop`（非 unload）、Ollama 卸模型走 `/api/generate keep_alive:0`（`/api/unload` 此版本 404）、Apple Silicon vm_stat 页大小 16384（非 65536，旧读数虚高 4×）、free≥12 是 load 时刻条件而非常驻
+- 备注：grep 递归进 .obsidian/plugins 触发 SIGTERM，已确认 3 新页 + Qwen 入链落盘；待 lint 复检 dangling/orphan
+- lint 复检结果：本轮 3 新页 + Qwen 入链 **0 悬空 / 0 孤立**；全库剩余 12 悬空（AI资讯/硅基流动/小红书 页引用的旧名）+ 3 孤立（Learn-Anything/Toonflow/Foni）为历史遗留，**按用户指示不动**（避免整库改名），留给每周 Lint 统一处置

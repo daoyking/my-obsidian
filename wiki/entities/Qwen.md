@@ -4,7 +4,7 @@ aliases: [Qwen, 通义千问, Qwen3.8, Qwen3.8-2.4T-A95B, Qwen-Max]
 type: entity
 tags: [ai, llm, model, alibaba, open-weights, moe]
 created: 2026-08-13
-updated: 2026-08-27
+updated: 2026-12-10
 sources: ["[[raw/articles/ai-hot-2026-09-03]]", "[[raw/articles/ai-hot-2026-08-27]]]", "[[raw/articles/ai-hot-2026-08-13]]", "[[raw/articles/ai-hot-2026-08-08]]"]
 status: active
 ---
@@ -41,10 +41,11 @@ status: active
 > 关联到 projects/ 下的具体项目。
 
 - （暂无直接使用）作为开放权重旗舰模型持续关注；2.4T 总参数 / 95B 激活的 MoE 配置是本地常驻 Agent 推理算力门槛的重要参照
+- 本机（M1 Pro 32GB）本地跑 Qwen 系列实测结论：日常主力 = Qwen3.6 35B-A3B（全内存 18~24 tok/s），Qwen4 内存紧张时反而慢，详见 [[本地模型一键满速-Magnitude]]
 
 ## 相关实体
 
-- [[SGLang]]（Day-0 推理支持）· [[Ling]]（同属国内开放权重 MoE 谱系对照）· [[Nemotron]]（开放权重 MoE 同期竞品）· [[Muse-Glimmer]]（开放权重多模态对照）· [[AI]]
+- [[SGLang]]（Day-0 推理支持）· [[Ling]]（同属国内开放权重 MoE 谱系对照）· [[Nemotron]]（开放权重 MoE 同期竞品）· [[Muse-Glimmer]]（开放权重多模态对照）· [[Magnitude]]（本地 GGUF 推理运行时）· [[Ollama]] · [[AI]]
 
 ## 相关概念
 
