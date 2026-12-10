@@ -929,7 +929,13 @@ status: active
 
 ### 2026-12-10 10:03 | Lint | 12 悬空清零（4 改名 + 7 建 seed）
 - 触发：用户「先清掉，12 个悬空按你说的改或建页」
-- 改名 4 处（AI资讯.md / 硅基流动.md / 小红书.md）：[[开源模型]]·[[OpenSource]]→[[开源]]、[[CI/CD]]→[[CI-CD]]、[[基准评测]]→[[基准测试]]、[[大模型]]→[[LLM]]
+- 改名 4 处（AI资讯.md / 硅基流动.md / 小红书.md）：`[[开源模型]]`·`[[OpenSource]]`→`[[开源]]`、`[[CI/CD]]`→`[[CI-CD]]`、`[[基准评测]]`→`[[基准测试]]`、`[[大模型]]`→`[[LLM]]`
 - 新建 7 个 seed 页：concepts/MoE.md、concepts/推理平台.md、concepts/IPO.md；entities/Search-Agent.md、entities/Siri.md、entities/Apple-Intelligence.md、entities/GPT.md（双链全部命中已有页，无新悬空）
 - lint 复检：悬空 12→**0**；孤立仍 3（Learn-Anything/Toonflow/Foni，按用户指示留给每周 Lint 处置）；frontmatter 缺 0
 - 页面总数 257→264，唯一链接目标 341→336（改名合并同义目标）
+
+### 2026-12-10 10:09 | Lint | 3 孤立清零（入链挂 AI工具集）+ 全库 0/0 达成
+- 触发：用户选「顺手把 3 个孤立也补上」
+- `wiki/topics/AI工具集.md` 三处入链：效率工具节挂 `[[Foni]]`、学习/导航节挂 `[[Learn-Anything]]`、LLMOps节挂 `[[Toonflow]]`；`updated`→2026-12-10
+- 修正 10:03 条 Lint 记录里裸写旧名的 `[[链接]]`（违反 LOG 反引号约定导致 5 个假悬空），已加反引号
+- lint 复检：悬空 **0** / 孤立 **0** / frontmatter 缺 0（唯一链接目标 344→339，同义目标合并），页面总数 264

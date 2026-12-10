@@ -4,7 +4,7 @@ aliases: [AI工具, chartGPT书签, AI产品集]
 type: topic
 tags: [ai, tools, bookmarks, collection]
 created: 2026-08-07
-updated: 2026-09-01
+updated: 2026-12-10
 sources: ["[[raw/web/chrome-bookmarks]]", "[[raw/articles/awesome-llm-apps]]"]
 status: active
 ---
@@ -37,15 +37,18 @@ status: active
 ## LLMOps / 应用构建平台
 
 - **Dify**（LLMOps 平台）· Coze · Copilot Hub · Anakin.ai · Rely.io（开发门户）
+- **[[Toonflow]]**（HBAI AI 短剧/漫剧生成平台，Bun+Electrobun，无限画布按镜头生成，本地可部署）
 - → 关联 [[MCP]]（工具生态方向）
 
 ## 文档 / 效率工具
 
 - ChatDOC（文档对话）· 酷表 ChatExcel · 通义听悟 · 梅林 Merlin（全站 GPT 接入）· Workout.lol · Zentask
+- **[[Foni]]**（按住 Fn 说话光标出文，Wispr Flow 的 Mac 开源替代，Parakeet+MLX 本地识别）
 
 ## 学习 / 导航
 
 - **AI for Beginners**（微软教程）· AItoolkit · 生成式 AI 景观 · 人工智能谷 AI Valley · FlowGPT（Prompts 社区）
+- **[[Learn-Anything]]**（开源知识地图/主题策展；官方仓尚为占位，待真正开源再升级）
 - → 关联 [[动手学大模型]] · [[Prompt工程]]
 
 ## 厂商 / 基础
