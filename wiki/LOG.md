@@ -926,3 +926,10 @@ status: active
 - 关键事实固化：magnitude `models stop`（非 unload）、Ollama 卸模型走 `/api/generate keep_alive:0`（`/api/unload` 此版本 404）、Apple Silicon vm_stat 页大小 16384（非 65536，旧读数虚高 4×）、free≥12 是 load 时刻条件而非常驻
 - 备注：grep 递归进 .obsidian/plugins 触发 SIGTERM，已确认 3 新页 + Qwen 入链落盘；待 lint 复检 dangling/orphan
 - lint 复检结果：本轮 3 新页 + Qwen 入链 **0 悬空 / 0 孤立**；全库剩余 12 悬空（AI资讯/硅基流动/小红书 页引用的旧名）+ 3 孤立（Learn-Anything/Toonflow/Foni）为历史遗留，**按用户指示不动**（避免整库改名），留给每周 Lint 统一处置
+
+### 2026-12-10 10:03 | Lint | 12 悬空清零（4 改名 + 7 建 seed）
+- 触发：用户「先清掉，12 个悬空按你说的改或建页」
+- 改名 4 处（AI资讯.md / 硅基流动.md / 小红书.md）：[[开源模型]]·[[OpenSource]]→[[开源]]、[[CI/CD]]→[[CI-CD]]、[[基准评测]]→[[基准测试]]、[[大模型]]→[[LLM]]
+- 新建 7 个 seed 页：concepts/MoE.md、concepts/推理平台.md、concepts/IPO.md；entities/Search-Agent.md、entities/Siri.md、entities/Apple-Intelligence.md、entities/GPT.md（双链全部命中已有页，无新悬空）
+- lint 复检：悬空 12→**0**；孤立仍 3（Learn-Anything/Toonflow/Foni，按用户指示留给每周 Lint 处置）；frontmatter 缺 0
+- 页面总数 257→264，唯一链接目标 341→336（改名合并同义目标）

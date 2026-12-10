@@ -750,8 +750,8 @@ updated: 2026-09-15
 
 | 事件 | 要点 | 关联 |
 |---|---|---|
-| **小红书 AllSpark 开源 Search Agent 模型 Iris** | 35B 与 397B 版本同量级成绩领先，权重与评测代码已公开，数据与训练配方将陆续公布 | [[小红书]] · [[Search-Agent]] · [[开源模型]] |
-| **硅基流动上线 Hy4 preview** | 770B 总参数、每 token 激活 49B、1M 上下文，Apache 2.0 开源，面向编码/分析/研究；支持接入 Claude Code/Cursor 等工具 | [[硅基流动]] · [[开源模型]] · [[大模型]] |
+| **小红书 AllSpark 开源 Search Agent 模型 Iris** | 35B 与 397B 版本同量级成绩领先，权重与评测代码已公开，数据与训练配方将陆续公布 | [[小红书]] · [[Search-Agent]] · [[开源]] |
+| **硅基流动上线 Hy4 preview** | 770B 总参数、每 token 激活 49B、1M 上下文，Apache 2.0 开源，面向编码/分析/研究；支持接入 Claude Code/Cursor 等工具 | [[硅基流动]] · [[开源]] · [[LLM]] |
 
 #### 产品发布/更新
 
@@ -769,7 +769,7 @@ updated: 2026-09-15
 
 | 事件 | 要点 | 关联 |
 |---|---|---|
-| **DeepSeek-V4.1-Flash (Max) 进入 Agent Arena 开源模型第 3 名** | 净提升 +4.87%，每任务中位成本 $0.07；成本比 Hy4 preview 低 68%，成绩仅差 0.09pp；总榜第 12，Confirmed Success 信号第 4（+13.75%） | [[DeepSeek]] · [[Agent]] · [[基准评测]] |
+| **DeepSeek-V4.1-Flash (Max) 进入 Agent Arena 开源模型第 3 名** | 净提升 +4.87%，每任务中位成本 $0.07；成本比 Hy4 preview 低 68%，成绩仅差 0.09pp；总榜第 12，Confirmed Success 信号第 4（+13.75%） | [[DeepSeek]] · [[Agent]] · [[基准测试]] |
 
 #### 技巧与观点
 
@@ -778,7 +778,7 @@ updated: 2026-09-15
 | **科技巨头放缓 AI 开发口头协议：安全共识还是卡特尔** | Altman/Amodei/Hassabis/Musk 周末粗略同意放慢开发、引入第三方审计、监管国内实验室；批评者称其为压制竞争者与开源的"卡特尔" | [[Anthropic]] · [[OpenAI]] · [[负责任AI]] · [[Google]] |
 | **GPT-5.6 Luna 对比 GPT-6 Astra 代码评审：$1.20 够用吗** | 50 个公开 PR 测试，Luna 找到 69 个 bug（Astra 92 个），成本 $0.20 vs $5.66，精度 74% vs 96% | [[OpenAI]] · [[GPT]] · [[Coding-Agent]] |
 | **Tomer Tunguz 解析 Amodei 放缓提议五派立场** | 梳理可解释性/劳工/经济/地缘政治/监管俘获五派，指出无任何一派给出具体速度 | [[Anthropic]] · [[负责任AI]] |
-| **Anthropic 重构测试影响分析应对 Agent 编码 CI 压力** | 工程师每季度交付量是 2021-2025 均值 8 倍，80% 由 Claude 编写，6 个月 CI 任务增长 25 倍 | [[Anthropic]] · [[Harness工程]] · [[CI/CD]] |
+| **Anthropic 重构测试影响分析应对 Agent 编码 CI 压力** | 工程师每季度交付量是 2021-2025 均值 8 倍，80% 由 Claude 编写，6 个月 CI 任务增长 25 倍 | [[Anthropic]] · [[Harness工程]] · [[CI-CD]] |
 
 #### 观点
 
@@ -794,7 +794,7 @@ updated: 2026-09-15
 - Apple Intelligence 的"屏幕感知"技术原理是什么？是否基于视觉语言模型（VLM）实时分析屏幕内容？与 [[多模态大模型]] 的关系？
 - Hy4 preview 的 770B 总参数 / 49B 激活参数 MoE 架构，与 DeepSeek-V4 系列 MoE 设计有何异同？
 - Anthropic IPO 的"调整后盈利"口径与 Google / Meta 的 FAANG 盈利口径有何可比性？投资者如何评估 AI 公司真实盈利能力？
-- 科技巨头"放缓协议"若成真，对 [[OpenSource]] 生态与独立 AI 实验室（如 Anthropic、Mistral）的生存空间有何影响？
+- 科技巨头"放缓协议"若成真，对 [[开源]] 生态与独立 AI 实验室（如 Anthropic、Mistral）的生存空间有何影响？
 
 ### 2026-08-21（AI HOT 日报）
 
